@@ -1,0 +1,10 @@
+# Game path
+path=C:\Users\froxez\Downloads\++Fortnite+Release-17.50-CL-17388565-Windows\17.50
+# Backend IP in format http(s)://ip:port
+backend=http://26.49.152.55:3551
+# Gameserver path
+gameserver=C:\Users\froxez\Desktop\rastafn hoster\Magnesium.dll
+# Gameserver account email
+email=froxez@gmail.com
+# Gameserver account password
+password=froxez12
